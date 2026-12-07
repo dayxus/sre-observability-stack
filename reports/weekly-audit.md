@@ -1,6 +1,6 @@
 # Weekly audit
 
-_Generated: 2026-11-30 19:01 UTC_
+_Generated: 2026-12-07 19:07 UTC_
 
 ## Pinned components
 
@@ -8,7 +8,7 @@ _Generated: 2026-11-30 19:01 UTC_
 | --- | --- | --- | --- |
 | Prometheus | `v3.14.0` | `v3.16.0` | minor |
 | Alertmanager | `v0.34.0` | `v0.35.1` | minor |
-| Blackbox exporter | `v0.28.0` | `v0.29.1` | minor |
+| Blackbox exporter | `v0.28.0` | `v0.30.0` | minor |
 | Node exporter | `v1.12.1` | `v1.13.1` | minor |
 | Grafana | `13.2.2` | `v13.3.2` | minor |
 | Loki | `3.7.7` | `v3.7.11` | patch |
@@ -19,7 +19,7 @@ _Generated: 2026-11-30 19:01 UTC_
 
 - **Prometheus**: pinned `v3.14.0`, upstream `v3.16.0` (minor drift) — https://github.com/prometheus/prometheus/blob/main/CHANGELOG.md
 - **Alertmanager**: pinned `v0.34.0`, upstream `v0.35.1` (minor drift) — https://github.com/prometheus/alertmanager/blob/main/CHANGELOG.md
-- **Blackbox exporter**: pinned `v0.28.0`, upstream `v0.29.1` (minor drift) — https://github.com/prometheus/blackbox_exporter/blob/master/CHANGELOG.md
+- **Blackbox exporter**: pinned `v0.28.0`, upstream `v0.30.0` (minor drift) — https://github.com/prometheus/blackbox_exporter/blob/master/CHANGELOG.md
 - **Node exporter**: pinned `v1.12.1`, upstream `v1.13.1` (minor drift) — https://github.com/prometheus/node_exporter/blob/master/CHANGELOG.md
 - **Grafana**: pinned `13.2.2`, upstream `v13.3.2` (minor drift) — https://github.com/grafana/grafana/blob/main/CHANGELOG.md
 - **Loki**: pinned `3.7.7`, upstream `v3.7.11` (patch drift) — https://github.com/grafana/loki/blob/main/CHANGELOG.md
