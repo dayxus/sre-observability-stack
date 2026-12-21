@@ -1,6 +1,6 @@
 # Weekly audit
 
-_Generated: 2026-12-15 01:27 UTC_
+_Generated: 2026-12-21 15:00 UTC_
 
 ## Pinned components
 
@@ -13,7 +13,7 @@ _Generated: 2026-12-15 01:27 UTC_
 | Grafana | `13.2.2` | `v13.4.0` | minor |
 | Loki | `3.7.7` | `v3.7.11` | patch |
 | Promtail | `3.6.11` | `3.6.11` | up_to_date |
-| Python (synthetic target image) | `3.13.15-slim` | `unknown` | unreachable |
+| Python (synthetic target image) | `3.13.15-slim` | `3.13.18-slim` | patch |
 
 ## Drift
 
@@ -23,6 +23,7 @@ _Generated: 2026-12-15 01:27 UTC_
 - **Node exporter**: pinned `v1.12.1`, upstream `v1.13.1` (minor drift) — https://github.com/prometheus/node_exporter/blob/master/CHANGELOG.md
 - **Grafana**: pinned `13.2.2`, upstream `v13.4.0` (minor drift) — https://github.com/grafana/grafana/blob/main/CHANGELOG.md
 - **Loki**: pinned `3.7.7`, upstream `v3.7.11` (patch drift) — https://github.com/grafana/loki/blob/main/CHANGELOG.md
+- **Python (synthetic target image)**: pinned `3.13.15-slim`, upstream `3.13.18-slim` (patch drift) — https://www.python.org/downloads/
 
 Patch and minor drift is applied by editing `versions.env` and letting CI run `scripts/validate.sh` plus the smoke job. A major drift is opened as an issue instead.
 
@@ -37,7 +38,3 @@ Patch and minor drift is applied by editing `versions.env` and letting CI run `s
 
 - upstream release APIs for every pinned component (GitHub Releases / Docker Hub tags)
 - `promtool check rules` with the newest published promtool against this repository's rules
-
-## Warnings
-
-- Python (synthetic target image): could not read upstream releases (no tag of library/python matches ^3\.13\.\d+-slim$)
